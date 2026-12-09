@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@source "../views";
+
+@theme {
+    --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+    --font-display: "Fraunces", Georgia, serif;
+
+    --color-forest-50: #edf5ef;
+    --color-forest-700: #316a56;
+    --color-ink: #1d302d;
+    --color-muted: #75817d;
+}
+
+@layer components {
+    .summary-card {
+        @apply shadow-sm transition duration-200 hover:-translate-y-0.5 hover:shadow-md;
+    }
+
+    .button {
+        @apply focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700;
+    }
+}

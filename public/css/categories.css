@@ -1,0 +1,3 @@
+.category-type{padding:4px 8px;border-radius:3px;font-size:10px;font-weight:600;white-space:nowrap}
+.category-type.expense{background:var(--coral-pale);color:var(--coral)}
+.category-type.income{background:var(--mint);color:var(--green)}

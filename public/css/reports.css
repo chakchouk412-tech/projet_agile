@@ -1,0 +1,2 @@
+.report-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.report-actions .button{white-space:nowrap}
+@media(max-width:700px){.report-actions{width:100%;justify-content:space-between}.report-actions .period-form{flex:1}.report-actions .period-form select{min-width:0;flex:1}}
